@@ -38,7 +38,7 @@ services:
       retries: 10
 
   time-tracking-postgres-backup:
-    image: tiredofit/db-backup:4.1.100
+    image: nfrastack/db-backup:5.1.2
     restart: unless-stopped
     depends_on:
       time-tracking-postgres:
